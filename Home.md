@@ -19,7 +19,7 @@ TALK_MONGO_URL=mongodb://127.0.0.1:27017/talk
 TALK_REDIS_URL=redis://127.0.0.1:6379
 TALK_ROOT_URL=http://35.240.160.177:3000
 TALK_PORT=3000
-TALK_JWT_SECRET=talk2tisane
+TALK_JWT_SECRET=talk2tisaneorsomethinglikethat
 TALK_ROOT_URL=http://35.240.160.177:3000/
 ```
 If the `TALK_ROOT_URL` is missing, then your admin pages will crash with the message `Failed to load resource: net::ERR_NAME_NOT_RESOLVED`. Don't forget the forward slash at the end. 
