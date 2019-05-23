@@ -26,7 +26,7 @@ If the `TALK_ROOT_URL` is missing, then your admin pages will crash with the mes
 
 ### Creating Users
 
-Run `./bin/cli-users create my_new_user` from the Talk root folder.
+Run `./bin/cli-users create` from the Talk root folder.
 
 ## Tisane API
 
