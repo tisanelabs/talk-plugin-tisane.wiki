@@ -23,3 +23,23 @@ TALK_JWT_SECRET=talk2tisane
 TALK_ROOT_URL=http://35.240.160.177:3000/
 ```
 If the `TALK_ROOT_URL` is missing, then your admin pages will crash with the message `Failed to load resource: net::ERR_NAME_NOT_RESOLVED`. Don't forget the forward slash at the end. 
+
+### Creating Users
+
+Run `./bin/cli-users create my_new_user` from the Talk root folder.
+
+## Tisane API
+
+### Invoking
+
+You need to invoke the POST `/parse` method. The method has a body and an API key passed as a header to `Ocp-Apim-Subscription-Key`. [Read more in the Specs document](https://github.com/tisanelabs/talk-plugin-tisane/blob/master/specs.md#tisane-api-calls).
+
+### Examples of Abuse for Test Purposes
+
+(For `language="en"`)
+
+* `personal_attack`: "you suck", "you're a moron"
+* `bigotry`: "Visigoths should not be allowed to drive fancy cars"
+* `sexual_advances`: "Do u hv a bf"
+* `profanity`: "fck"
+* `criminal_activity`: "I'll shoot you"
