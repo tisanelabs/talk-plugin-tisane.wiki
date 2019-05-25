@@ -28,6 +28,24 @@ If the `TALK_ROOT_URL` is missing, then your admin pages will crash with the mes
 
 Run `./bin/cli-users create` from the Talk root folder.
 
+### Linking the Plug-in
+
+In order to link the plug-in, the code must be deployed and the Talk configuration must be updated as described. While the code update must be done every time it changes (obviously), the registration must be only done once. 
+
+In order to pull the plug-in from the GitHub repository:
+
+1. Navigate to the Talk root folder.
+2. `cd plugins`
+3. `mkdir talk-plugin-tisane` (only once)
+4. `git clone https://github.com/tisanelabs/talk-plugin-tisane.git`
+
+As described in the guide under the [Plugin Registration](https://docs.coralproject.net/talk/plugins/) chapter, in order to perform the registration:
+
+1. Edit `plugins.default.json` or one of the other files using an editor like nano, e.g. `nano plugins.default.json`.
+2. Add `talk-plugin-tisane` to both `server` and `client`.
+3. Exit *nano* and save using Ctrl-X.
+4. Complete the registration by navigating back to the Talk root folder, and running `./bin/cli-plugins reconcile`.
+
 ## Tisane API
 
 ### Invoking
