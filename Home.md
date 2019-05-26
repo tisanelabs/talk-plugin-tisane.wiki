@@ -37,7 +37,7 @@ In order to pull the plug-in from the GitHub repository:
 1. Navigate to the Talk root folder.
 2. `cd plugins` to navigate to the plug-ins folder.
 3. `mkdir talk-plugin-tisane` (only once) to create the folder.
-4. `git clone https://github.com/tisanelabs/talk-plugin-tisane.git` to pull the latest code.
+4. Pull the code using: `git clone https://github.com/tisanelabs/talk-plugin-tisane.git` (to initialize) or `git pull origin master` to update.
 
 As described in the guide under the [Plugin Registration](https://docs.coralproject.net/talk/plugins/) chapter, in order to perform the registration:
 
