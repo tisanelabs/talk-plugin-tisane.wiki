@@ -6,6 +6,13 @@
 
 The Talk service is started by `yarn watch:server`. However, if you are running it while logged on via SSH, it will stop when you log out. 
 
+*Warning*. If MongoDB an Redis are run from Docker, they have to be restarted every time the system reboots:
+
+```
+docker run -p 127.0.0.1:6379:6379 -d redis
+docker run -p 127.0.0.1:27017:27017 -d mongo
+```
+
 To keep it running, use `tmux` as discussed in [these Stackoverflow pages](https://askubuntu.com/questions/8653/how-to-keep-processes-running-after-ending-ssh-session).
 To restart, you have to kill tmux by [issuing the `pkill -f tmux` command](https://askubuntu.com/questions/868186/how-to-kill-all-tmux-sessions-or-at-least-multiple-sessions-from-the-cli). 
 
