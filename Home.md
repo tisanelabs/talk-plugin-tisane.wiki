@@ -16,6 +16,10 @@ docker run -p 127.0.0.1:27017:27017 -d mongo
 To keep it running, use `tmux` as discussed in [these Stackoverflow pages](https://askubuntu.com/questions/8653/how-to-keep-processes-running-after-ending-ssh-session).
 To restart, you have to kill tmux by [issuing the `pkill -f tmux` command](https://askubuntu.com/questions/868186/how-to-kill-all-tmux-sessions-or-at-least-multiple-sessions-from-the-cli). 
 
+#### ENOSPC error
+
+Here are the [workarounds](https://stackoverflow.com/questions/22475849/node-js-what-is-enospc-error-and-how-to-solve).
+
 ### Configuration
 
 Use `nano` or any other editor to edit the `.env` configuration file from the root Talk folder as described in the [Coral configuration guide](https://docs.coralproject.net/talk/configuration/). An example configuration:
