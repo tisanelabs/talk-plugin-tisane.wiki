@@ -18,7 +18,9 @@ To restart, you have to kill tmux by [issuing the `pkill -f tmux` command](https
 
 #### ENOSPC error
 
-Here are the [workarounds](https://stackoverflow.com/questions/22475849/node-js-what-is-enospc-error-and-how-to-solve).
+Here are the [workarounds](https://stackoverflow.com/questions/22475849/node-js-what-is-enospc-error-and-how-to-solve). This works best:
+
+`echo fs.inotify.max_user_watches=524288 | sudo tee -a /etc/sysctl.conf && sudo sysctl -p`
 
 ### Configuration
 
